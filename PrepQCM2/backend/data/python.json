@@ -1,0 +1,428 @@
+{
+  "subject_id": "python_basics",
+  "subject_name": "Python",
+  "subject_name_fr": "Python",
+  "description": "Programmation Python - Des bases aux concepts intermédiaires",
+  "icon": "/images/subjects/python.png",
+  "total_levels": 2,
+  "passing_score": 15,
+  "questions_per_level": 20,
+  "levels": [
+    {
+      "level_number": 1,
+      "difficulty": "Débutant",
+      "title": "Les Bases de Python",
+      "passing_score": 15,
+      "questions": [
+        {
+          "_id": "py_l1_q1",
+          "question": "Quelle est la syntaxe correcte pour afficher 'Bonjour' en Python ?",
+          "options": [
+            {"id": "A", "text": "print('Bonjour')", "is_correct": true},
+            {"id": "B", "text": "echo('Bonjour')", "is_correct": false},
+            {"id": "C", "text": "console.log('Bonjour')", "is_correct": false},
+            {"id": "D", "text": "printf('Bonjour')", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q2",
+          "question": "Quel est le type de données de la valeur 42 ?",
+          "options": [
+            {"id": "A", "text": "str", "is_correct": false},
+            {"id": "B", "text": "int", "is_correct": true},
+            {"id": "C", "text": "float", "is_correct": false},
+            {"id": "D", "text": "bool", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q3",
+          "question": "Comment déclarer une variable 'age' avec la valeur 25 ?",
+          "options": [
+            {"id": "A", "text": "int age = 25", "is_correct": false},
+            {"id": "B", "text": "age = 25", "is_correct": true},
+            {"id": "C", "text": "var age = 25", "is_correct": false},
+            {"id": "D", "text": "age := 25", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q4",
+          "question": "Quelle fonction permet de connaître le type d'une variable ?",
+          "options": [
+            {"id": "A", "text": "typeof()", "is_correct": false},
+            {"id": "B", "text": "type()", "is_correct": true},
+            {"id": "C", "text": "gettype()", "is_correct": false},
+            {"id": "D", "text": "datatype()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q5",
+          "question": "Comment écrire un commentaire sur une ligne ?",
+          "options": [
+            {"id": "A", "text": "// commentaire", "is_correct": false},
+            {"id": "B", "text": "/* commentaire */", "is_correct": false},
+            {"id": "C", "text": "# commentaire", "is_correct": true},
+            {"id": "D", "text": "-- commentaire", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q6",
+          "question": "Quel opérateur calcule la puissance en Python ?",
+          "options": [
+            {"id": "A", "text": "^", "is_correct": false},
+            {"id": "B", "text": "**", "is_correct": true},
+            {"id": "C", "text": "pow", "is_correct": false},
+            {"id": "D", "text": "^2", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q7",
+          "question": "Quelle est la sortie de : len('Python') ?",
+          "options": [
+            {"id": "A", "text": "5", "is_correct": false},
+            {"id": "B", "text": "6", "is_correct": true},
+            {"id": "C", "text": "7", "is_correct": false},
+            {"id": "D", "text": "Erreur", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q8",
+          "question": "Comment convertir une chaîne en entier ?",
+          "options": [
+            {"id": "A", "text": "str()", "is_correct": false},
+            {"id": "B", "text": "int()", "is_correct": true},
+            {"id": "C", "text": "float()", "is_correct": false},
+            {"id": "D", "text": "convert()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q9",
+          "question": "Qu'est-ce qui termine une instruction Python ?",
+          "options": [
+            {"id": "A", "text": ";", "is_correct": false},
+            {"id": "B", "text": ".", "is_correct": false},
+            {"id": "C", "text": "Nouvelle ligne", "is_correct": true},
+            {"id": "D", "text": ":", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q10",
+          "question": "Quel mot-clé crée une condition ?",
+          "options": [
+            {"id": "A", "text": "when", "is_correct": false},
+            {"id": "B", "text": "if", "is_correct": true},
+            {"id": "C", "text": "condition", "is_correct": false},
+            {"id": "D", "text": "check", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q11",
+          "question": "Comment créer une liste vide ?",
+          "options": [
+            {"id": "A", "text": "list = {}", "is_correct": false},
+            {"id": "B", "text": "list = []", "is_correct": true},
+            {"id": "C", "text": "list = ()", "is_correct": false},
+            {"id": "D", "text": "list = <>", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q12",
+          "question": "Combien d'espaces pour l'indentation standard ?",
+          "options": [
+            {"id": "A", "text": "2 espaces", "is_correct": false},
+            {"id": "B", "text": "4 espaces", "is_correct": true},
+            {"id": "C", "text": "Pas d'indentation", "is_correct": false},
+            {"id": "D", "text": "8 espaces", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q13",
+          "question": "Quel est le type de résultat de : 10 / 3 ?",
+          "options": [
+            {"id": "A", "text": "int", "is_correct": false},
+            {"id": "B", "text": "float", "is_correct": true},
+            {"id": "C", "text": "str", "is_correct": false},
+            {"id": "D", "text": "bool", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q14",
+          "question": "Quel opérateur est utilisé pour la division entière ?",
+          "options": [
+            {"id": "A", "text": "/", "is_correct": false},
+            {"id": "B", "text": "//", "is_correct": true},
+            {"id": "C", "text": "%", "is_correct": false},
+            {"id": "D", "text": "div", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q15",
+          "question": "Que signifie l'opérateur % ?",
+          "options": [
+            {"id": "A", "text": "Pourcentage", "is_correct": false},
+            {"id": "B", "text": "Modulo (reste de division)", "is_correct": true},
+            {"id": "C", "text": "Division", "is_correct": false},
+            {"id": "D", "text": "Multiplication", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q16",
+          "question": "Quelle fonction permet de demander une entrée utilisateur ?",
+          "options": [
+            {"id": "A", "text": "scanf()", "is_correct": false},
+            {"id": "B", "text": "input()", "is_correct": true},
+            {"id": "C", "text": "read()", "is_correct": false},
+            {"id": "D", "text": "get()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q17",
+          "question": "Quelle est l'extension d'un fichier Python ?",
+          "options": [
+            {"id": "A", "text": ".python", "is_correct": false},
+            {"id": "B", "text": ".py", "is_correct": true},
+            {"id": "C", "text": ".pt", "is_correct": false},
+            {"id": "D", "text": ".pyt", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q18",
+          "question": "Quel est le résultat de : bool(0) ?",
+          "options": [
+            {"id": "A", "text": "True", "is_correct": false},
+            {"id": "B", "text": "False", "is_correct": true},
+            {"id": "C", "text": "0", "is_correct": false},
+            {"id": "D", "text": "None", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q19",
+          "question": "Comment concaténer 'Hello' et 'World' ?",
+          "options": [
+            {"id": "A", "text": "'Hello' + 'World'", "is_correct": true},
+            {"id": "B", "text": "'Hello' & 'World'", "is_correct": false},
+            {"id": "C", "text": "'Hello' . 'World'", "is_correct": false},
+            {"id": "D", "text": "join('Hello', 'World')", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l1_q20",
+          "question": "Quelle est la valeur booléenne pour 'Vrai' en Python ?",
+          "options": [
+            {"id": "A", "text": "true", "is_correct": false},
+            {"id": "B", "text": "TRUE", "is_correct": false},
+            {"id": "C", "text": "True", "is_correct": true},
+            {"id": "D", "text": "vrai", "is_correct": false}
+          ]
+        }
+      ]
+    },
+    {
+      "level_number": 2,
+      "difficulty": "Intermédiaire",
+      "title": "Structures de Données et Fonctions",
+      "passing_score": 15,
+      "questions": [
+        {
+          "_id": "py_l2_q1",
+          "question": "Comment définir une fonction en Python ?",
+          "options": [
+            {"id": "A", "text": "function maFonction():", "is_correct": false},
+            {"id": "B", "text": "def maFonction():", "is_correct": true},
+            {"id": "C", "text": "func maFonction():", "is_correct": false},
+            {"id": "D", "text": "define maFonction():", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q2",
+          "question": "Quelle méthode ajoute un élément à la fin d'une liste ?",
+          "options": [
+            {"id": "A", "text": "add()", "is_correct": false},
+            {"id": "B", "text": "append()", "is_correct": true},
+            {"id": "C", "text": "push()", "is_correct": false},
+            {"id": "D", "text": "insert()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q3",
+          "question": "Comment créer une boucle qui itère 5 fois ?",
+          "options": [
+            {"id": "A", "text": "for i in 5:", "is_correct": false},
+            {"id": "B", "text": "for i in range(5):", "is_correct": true},
+            {"id": "C", "text": "for i = 0 to 5:", "is_correct": false},
+            {"id": "D", "text": "loop 5:", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q4",
+          "question": "Quelle structure de données n'accepte pas de doublons ?",
+          "options": [
+            {"id": "A", "text": "list", "is_correct": false},
+            {"id": "B", "text": "tuple", "is_correct": false},
+            {"id": "C", "text": "set", "is_correct": true},
+            {"id": "D", "text": "dict", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q5",
+          "question": "Comment accéder au dernier élément d'une liste ?",
+          "options": [
+            {"id": "A", "text": "liste[last]", "is_correct": false},
+            {"id": "B", "text": "liste[-1]", "is_correct": true},
+            {"id": "C", "text": "liste[end]", "is_correct": false},
+            {"id": "D", "text": "liste.last()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q6",
+          "question": "Que fait la méthode split() sur une chaîne ?",
+          "options": [
+            {"id": "A", "text": "Divise en caractères", "is_correct": false},
+            {"id": "B", "text": "Crée une liste de mots", "is_correct": true},
+            {"id": "C", "text": "Supprime les espaces", "is_correct": false},
+            {"id": "D", "text": "Inverse la chaîne", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q7",
+          "question": "Comment créer un dictionnaire vide ?",
+          "options": [
+            {"id": "A", "text": "dict = []", "is_correct": false},
+            {"id": "B", "text": "dict = {}", "is_correct": true},
+            {"id": "C", "text": "dict = ()", "is_correct": false},
+            {"id": "D", "text": "dict = set()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q8",
+          "question": "Quel mot-clé permet de sortir d'une boucle ?",
+          "options": [
+            {"id": "A", "text": "exit", "is_correct": false},
+            {"id": "B", "text": "break", "is_correct": true},
+            {"id": "C", "text": "stop", "is_correct": false},
+            {"id": "D", "text": "end", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q9",
+          "question": "Que fait le mot-clé 'continue' dans une boucle ?",
+          "options": [
+            {"id": "A", "text": "Arrête la boucle", "is_correct": false},
+            {"id": "B", "text": "Passe à l'itération suivante", "is_correct": true},
+            {"id": "C", "text": "Recommence depuis le début", "is_correct": false},
+            {"id": "D", "text": "Ne fait rien", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q10",
+          "question": "Comment gérer les exceptions en Python ?",
+          "options": [
+            {"id": "A", "text": "try...catch", "is_correct": false},
+            {"id": "B", "text": "try...except", "is_correct": true},
+            {"id": "C", "text": "try...error", "is_correct": false},
+            {"id": "D", "text": "catch...error", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q11",
+          "question": "Comment importer le module 'math' ?",
+          "options": [
+            {"id": "A", "text": "include math", "is_correct": false},
+            {"id": "B", "text": "import math", "is_correct": true},
+            {"id": "C", "text": "require math", "is_correct": false},
+            {"id": "D", "text": "using math", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q12",
+          "question": "Quelle méthode supprime un élément d'une liste par sa valeur ?",
+          "options": [
+            {"id": "A", "text": "delete()", "is_correct": false},
+            {"id": "B", "text": "remove()", "is_correct": true},
+            {"id": "C", "text": "pop()", "is_correct": false},
+            {"id": "D", "text": "discard()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q13",
+          "question": "Que retourne la fonction range(3) ?",
+          "options": [
+            {"id": "A", "text": "[1, 2, 3]", "is_correct": false},
+            {"id": "B", "text": "[0, 1, 2]", "is_correct": true},
+            {"id": "C", "text": "[0, 1, 2, 3]", "is_correct": false},
+            {"id": "D", "text": "[1, 2]", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q14",
+          "question": "Comment vérifier si une clé existe dans un dictionnaire ?",
+          "options": [
+            {"id": "A", "text": "key exists dict", "is_correct": false},
+            {"id": "B", "text": "key in dict", "is_correct": true},
+            {"id": "C", "text": "dict.has(key)", "is_correct": false},
+            {"id": "D", "text": "dict.contains(key)", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q15",
+          "question": "Quelle est la différence entre une liste et un tuple ?",
+          "options": [
+            {"id": "A", "text": "Aucune différence", "is_correct": false},
+            {"id": "B", "text": "Le tuple est immuable", "is_correct": true},
+            {"id": "C", "text": "La liste est plus rapide", "is_correct": false},
+            {"id": "D", "text": "Le tuple accepte différents types", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q16",
+          "question": "Comment créer une copie d'une liste ?",
+          "options": [
+            {"id": "A", "text": "nouvelle = ancienne", "is_correct": false},
+            {"id": "B", "text": "nouvelle = ancienne.copy()", "is_correct": true},
+            {"id": "C", "text": "nouvelle = copy(ancienne)", "is_correct": false},
+            {"id": "D", "text": "nouvelle = ancienne.clone()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q17",
+          "question": "Quelle méthode transforme une chaîne en majuscules ?",
+          "options": [
+            {"id": "A", "text": "toUpper()", "is_correct": false},
+            {"id": "B", "text": "upper()", "is_correct": true},
+            {"id": "C", "text": "uppercase()", "is_correct": false},
+            {"id": "D", "text": "capitalize()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q18",
+          "question": "Comment ouvrir un fichier en mode lecture ?",
+          "options": [
+            {"id": "A", "text": "open('file.txt', 'read')", "is_correct": false},
+            {"id": "B", "text": "open('file.txt', 'r')", "is_correct": true},
+            {"id": "C", "text": "open('file.txt', 'rb')", "is_correct": false},
+            {"id": "D", "text": "file.open('file.txt')", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q19",
+          "question": "Quelle est la sortie de : [1, 2] * 2 ?",
+          "options": [
+            {"id": "A", "text": "[2, 4]", "is_correct": false},
+            {"id": "B", "text": "[1, 2, 1, 2]", "is_correct": true},
+            {"id": "C", "text": "[1, 2, 2]", "is_correct": false},
+            {"id": "D", "text": "Erreur", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "py_l2_q20",
+          "question": "Comment créer une fonction lambda qui double un nombre ?",
+          "options": [
+            {"id": "A", "text": "lambda: x * 2", "is_correct": false},
+            {"id": "B", "text": "lambda x: x * 2", "is_correct": true},
+            {"id": "C", "text": "lambda(x) => x * 2", "is_correct": false},
+            {"id": "D", "text": "def lambda x: x * 2", "is_correct": false}
+          ]
+        }
+      ]
+    }
+  ]
+}

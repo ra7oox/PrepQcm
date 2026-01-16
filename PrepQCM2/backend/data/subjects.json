@@ -1,0 +1,49 @@
+{
+  "subjects": [
+    {
+      "id": "python_basics",
+      "name": "Python",
+      "name_fr": "Python",
+      "description": "Langage de programmation polyvalent et facile à apprendre",
+      "icon": "/images/subjects/python.png",
+      "color": "#3776AB",
+      "file": "python.json",
+      "total_levels": 2,
+      "is_active": true,
+      "order": 1
+    },
+    {
+      "id": "java_basics",
+      "name": "Java",
+      "name_fr": "Java",
+      "description": "Programmation orientée objet avec Java",
+      "icon": "/images/subjects/java.png",
+      "color": "#007396",
+      "file": "java.json",
+      "total_levels": 2,
+      "is_active": true,
+      "order": 2
+    },
+    {
+      "id": "react_basics",
+      "name": "react",
+      "name_fr": "react",
+      "description": "bibiotheque react",
+      "icon": "/images/subjects/react.png",
+      "color": "#007396",
+      "file": "react.json",
+      "total_levels": 2,
+      "is_active": true,
+      "order": 3
+    }
+  ],
+  "global_config": {
+    "questions_per_level": 20,
+    "passing_score": 15,
+    "passing_percentage": 75,
+    "max_attempts_per_level": null,
+    "show_correct_answers": true,
+    "randomize_questions": true,
+    "randomize_options": true
+  }
+}

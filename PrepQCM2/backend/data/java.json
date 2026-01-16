@@ -1,0 +1,428 @@
+{
+  "subject_id": "java_basics",
+  "subject_name": "Java",
+  "subject_name_fr": "Java",
+  "description": "Programmation orientée objet avec Java",
+  "icon": "/images/subjects/java.png",
+  "total_levels": 2,
+  "passing_score": 15,
+  "questions_per_level": 20,
+  "levels": [
+    {
+      "level_number": 1,
+      "difficulty": "Débutant",
+      "title": "Les Bases de Java",
+      "passing_score": 15,
+      "questions": [
+        {
+          "_id": "java_l1_q1",
+          "question": "Quelle est l'extension d'un fichier source Java ?",
+          "options": [
+            {"id": "A", "text": ".java", "is_correct": true},
+            {"id": "B", "text": ".class", "is_correct": false},
+            {"id": "C", "text": ".jar", "is_correct": false},
+            {"id": "D", "text": ".jv", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q2",
+          "question": "Comment déclarer la méthode principale en Java ?",
+          "options": [
+            {"id": "A", "text": "function main()", "is_correct": false},
+            {"id": "B", "text": "public static void main(String[] args)", "is_correct": true},
+            {"id": "C", "text": "def main():", "is_correct": false},
+            {"id": "D", "text": "void main()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q3",
+          "question": "Quel est le type de données pour les nombres entiers ?",
+          "options": [
+            {"id": "A", "text": "integer", "is_correct": false},
+            {"id": "B", "text": "int", "is_correct": true},
+            {"id": "C", "text": "number", "is_correct": false},
+            {"id": "D", "text": "Integer", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q4",
+          "question": "Comment afficher du texte en Java ?",
+          "options": [
+            {"id": "A", "text": "print('Hello')", "is_correct": false},
+            {"id": "B", "text": "System.out.println('Hello')", "is_correct": true},
+            {"id": "C", "text": "console.log('Hello')", "is_correct": false},
+            {"id": "D", "text": "echo 'Hello'", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q5",
+          "question": "Quel mot-clé est utilisé pour créer une classe ?",
+          "options": [
+            {"id": "A", "text": "create", "is_correct": false},
+            {"id": "B", "text": "class", "is_correct": true},
+            {"id": "C", "text": "def", "is_correct": false},
+            {"id": "D", "text": "new", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q6",
+          "question": "Comment déclarer une variable constante ?",
+          "options": [
+            {"id": "A", "text": "const", "is_correct": false},
+            {"id": "B", "text": "final", "is_correct": true},
+            {"id": "C", "text": "static", "is_correct": false},
+            {"id": "D", "text": "constant", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q7",
+          "question": "Quel est l'opérateur de comparaison d'égalité ?",
+          "options": [
+            {"id": "A", "text": "=", "is_correct": false},
+            {"id": "B", "text": "==", "is_correct": true},
+            {"id": "C", "text": "equals", "is_correct": false},
+            {"id": "D", "text": "===", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q8",
+          "question": "Comment créer un objet d'une classe ?",
+          "options": [
+            {"id": "A", "text": "new ClassName()", "is_correct": true},
+            {"id": "B", "text": "create ClassName()", "is_correct": false},
+            {"id": "C", "text": "ClassName.new()", "is_correct": false},
+            {"id": "D", "text": "make ClassName()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q9",
+          "question": "Quel type de données pour vrai/faux ?",
+          "options": [
+            {"id": "A", "text": "bool", "is_correct": false},
+            {"id": "B", "text": "boolean", "is_correct": true},
+            {"id": "C", "text": "bit", "is_correct": false},
+            {"id": "D", "text": "logical", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q10",
+          "question": "Comment écrire un commentaire sur une ligne ?",
+          "options": [
+            {"id": "A", "text": "# commentaire", "is_correct": false},
+            {"id": "B", "text": "// commentaire", "is_correct": true},
+            {"id": "C", "text": "/* commentaire", "is_correct": false},
+            {"id": "D", "text": "-- commentaire", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q11",
+          "question": "Quel mot-clé pour hériter d'une classe ?",
+          "options": [
+            {"id": "A", "text": "inherits", "is_correct": false},
+            {"id": "B", "text": "extends", "is_correct": true},
+            {"id": "C", "text": "implements", "is_correct": false},
+            {"id": "D", "text": "derives", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q12",
+          "question": "Quelle est la taille d'un int en Java ?",
+          "options": [
+            {"id": "A", "text": "16 bits", "is_correct": false},
+            {"id": "B", "text": "32 bits", "is_correct": true},
+            {"id": "C", "text": "64 bits", "is_correct": false},
+            {"id": "D", "text": "8 bits", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q13",
+          "question": "Quel package contient la classe String ?",
+          "options": [
+            {"id": "A", "text": "java.io", "is_correct": false},
+            {"id": "B", "text": "java.lang", "is_correct": true},
+            {"id": "C", "text": "java.util", "is_correct": false},
+            {"id": "D", "text": "java.string", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q14",
+          "question": "Comment déclarer un tableau d'entiers ?",
+          "options": [
+            {"id": "A", "text": "int array[]", "is_correct": false},
+            {"id": "B", "text": "int[] array", "is_correct": true},
+            {"id": "C", "text": "array<int>", "is_correct": false},
+            {"id": "D", "text": "Array int", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q15",
+          "question": "Quel mot-clé pour définir une interface ?",
+          "options": [
+            {"id": "A", "text": "class", "is_correct": false},
+            {"id": "B", "text": "interface", "is_correct": true},
+            {"id": "C", "text": "abstract", "is_correct": false},
+            {"id": "D", "text": "protocol", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q16",
+          "question": "Comment gérer les exceptions ?",
+          "options": [
+            {"id": "A", "text": "if-else", "is_correct": false},
+            {"id": "B", "text": "try-catch", "is_correct": true},
+            {"id": "C", "text": "error-handle", "is_correct": false},
+            {"id": "D", "text": "throw-catch", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q17",
+          "question": "Quel est l'opérateur ET logique ?",
+          "options": [
+            {"id": "A", "text": "&", "is_correct": false},
+            {"id": "B", "text": "&&", "is_correct": true},
+            {"id": "C", "text": "AND", "is_correct": false},
+            {"id": "D", "text": "and", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q18",
+          "question": "Comment créer une boucle while ?",
+          "options": [
+            {"id": "A", "text": "while (condition) {}", "is_correct": true},
+            {"id": "B", "text": "loop (condition) {}", "is_correct": false},
+            {"id": "C", "text": "repeat (condition) {}", "is_correct": false},
+            {"id": "D", "text": "do (condition) {}", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q19",
+          "question": "Quel modificateur rend une méthode accessible partout ?",
+          "options": [
+            {"id": "A", "text": "private", "is_correct": false},
+            {"id": "B", "text": "public", "is_correct": true},
+            {"id": "C", "text": "protected", "is_correct": false},
+            {"id": "D", "text": "default", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l1_q20",
+          "question": "Quelle est la superclasse de toutes les classes Java ?",
+          "options": [
+            {"id": "A", "text": "Class", "is_correct": false},
+            {"id": "B", "text": "Object", "is_correct": true},
+            {"id": "C", "text": "Super", "is_correct": false},
+            {"id": "D", "text": "Base", "is_correct": false}
+          ]
+        }
+      ]
+    },
+    {
+      "level_number": 2,
+      "difficulty": "Intermédiaire",
+      "title": "POO et Collections",
+      "passing_score": 15,
+      "questions": [
+        {
+          "_id": "java_l2_q1",
+          "question": "Qu'est-ce que l'encapsulation ?",
+          "options": [
+            {"id": "A", "text": "Cacher les détails d'implémentation", "is_correct": true},
+            {"id": "B", "text": "Créer plusieurs objets", "is_correct": false},
+            {"id": "C", "text": "Hériter d'une classe", "is_correct": false},
+            {"id": "D", "text": "Utiliser des interfaces", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q2",
+          "question": "Quel package contient ArrayList ?",
+          "options": [
+            {"id": "A", "text": "java.lang", "is_correct": false},
+            {"id": "B", "text": "java.util", "is_correct": true},
+            {"id": "C", "text": "java.io", "is_correct": false},
+            {"id": "D", "text": "java.collection", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q3",
+          "question": "Comment définir une méthode abstraite ?",
+          "options": [
+            {"id": "A", "text": "virtual void method()", "is_correct": false},
+            {"id": "B", "text": "abstract void method();", "is_correct": true},
+            {"id": "C", "text": "interface void method()", "is_correct": false},
+            {"id": "D", "text": "pure void method()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q4",
+          "question": "Quelle interface pour les listes ordonnées ?",
+          "options": [
+            {"id": "A", "text": "Set", "is_correct": false},
+            {"id": "B", "text": "List", "is_correct": true},
+            {"id": "C", "text": "Map", "is_correct": false},
+            {"id": "D", "text": "Queue", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q5",
+          "question": "Comment parcourir une collection avec for-each ?",
+          "options": [
+            {"id": "A", "text": "for (Type item : collection)", "is_correct": true},
+            {"id": "B", "text": "foreach (Type item in collection)", "is_correct": false},
+            {"id": "C", "text": "for item in collection", "is_correct": false},
+            {"id": "D", "text": "for (item of collection)", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q6",
+          "question": "Qu'est-ce que le polymorphisme ?",
+          "options": [
+            {"id": "A", "text": "Plusieurs formes d'un objet", "is_correct": true},
+            {"id": "B", "text": "Plusieurs constructeurs", "is_correct": false},
+            {"id": "C", "text": "Plusieurs classes", "is_correct": false},
+            {"id": "D", "text": "Plusieurs packages", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q7",
+          "question": "Quel mot-clé pour appeler le constructeur parent ?",
+          "options": [
+            {"id": "A", "text": "parent()", "is_correct": false},
+            {"id": "B", "text": "super()", "is_correct": true},
+            {"id": "C", "text": "base()", "is_correct": false},
+            {"id": "D", "text": "this()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q8",
+          "question": "Quelle collection n'accepte pas de doublons ?",
+          "options": [
+            {"id": "A", "text": "ArrayList", "is_correct": false},
+            {"id": "B", "text": "HashSet", "is_correct": true},
+            {"id": "C", "text": "LinkedList", "is_correct": false},
+            {"id": "D", "text": "Vector", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q9",
+          "question": "Comment implémenter plusieurs interfaces ?",
+          "options": [
+            {"id": "A", "text": "class A implements B, C", "is_correct": true},
+            {"id": "B", "text": "class A extends B, C", "is_correct": false},
+            {"id": "C", "text": "class A uses B, C", "is_correct": false},
+            {"id": "D", "text": "class A : B, C", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q10",
+          "question": "Quelle méthode pour obtenir la taille d'une liste ?",
+          "options": [
+            {"id": "A", "text": "length()", "is_correct": false},
+            {"id": "B", "text": "size()", "is_correct": true},
+            {"id": "C", "text": "count()", "is_correct": false},
+            {"id": "D", "text": "getSize()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q11",
+          "question": "Qu'est-ce qu'une classe finale ?",
+          "options": [
+            {"id": "A", "text": "Ne peut pas être héritée", "is_correct": true},
+            {"id": "B", "text": "Ne peut pas être instanciée", "is_correct": false},
+            {"id": "C", "text": "Ne peut pas avoir de méthodes", "is_correct": false},
+            {"id": "D", "text": "Ne peut pas être modifiée", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q12",
+          "question": "Comment créer une HashMap ?",
+          "options": [
+            {"id": "A", "text": "new HashMap<>()", "is_correct": true},
+            {"id": "B", "text": "new Map<>()", "is_correct": false},
+            {"id": "C", "text": "HashMap.create()", "is_correct": false},
+            {"id": "D", "text": "new Dictionary<>()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q13",
+          "question": "Quelle exception pour division par zéro ?",
+          "options": [
+            {"id": "A", "text": "DivisionException", "is_correct": false},
+            {"id": "B", "text": "ArithmeticException", "is_correct": true},
+            {"id": "C", "text": "MathException", "is_correct": false},
+            {"id": "D", "text": "ZeroException", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q14",
+          "question": "Quel mot-clé pour synchroniser un bloc ?",
+          "options": [
+            {"id": "A", "text": "lock", "is_correct": false},
+            {"id": "B", "text": "synchronized", "is_correct": true},
+            {"id": "C", "text": "mutex", "is_correct": false},
+            {"id": "D", "text": "atomic", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q15",
+          "question": "Comment comparer deux objets String ?",
+          "options": [
+            {"id": "A", "text": "==", "is_correct": false},
+            {"id": "B", "text": "equals()", "is_correct": true},
+            {"id": "C", "text": "compare()", "is_correct": false},
+            {"id": "D", "text": "===", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q16",
+          "question": "Qu'est-ce qu'un constructeur par défaut ?",
+          "options": [
+            {"id": "A", "text": "Sans paramètres", "is_correct": true},
+            {"id": "B", "text": "Avec tous les paramètres", "is_correct": false},
+            {"id": "C", "text": "Qui retourne void", "is_correct": false},
+            {"id": "D", "text": "Qui est privé", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q17",
+          "question": "Comment lire un fichier en Java ?",
+          "options": [
+            {"id": "A", "text": "FileReader", "is_correct": true},
+            {"id": "B", "text": "FileLoader", "is_correct": false},
+            {"id": "C", "text": "FileInput", "is_correct": false},
+            {"id": "D", "text": "FileOpen", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q18",
+          "question": "Quelle méthode pour convertir String en int ?",
+          "options": [
+            {"id": "A", "text": "toInt()", "is_correct": false},
+            {"id": "B", "text": "Integer.parseInt()", "is_correct": true},
+            {"id": "C", "text": "int.parse()", "is_correct": false},
+            {"id": "D", "text": "convert()", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q19",
+          "question": "Qu'est-ce qu'une classe abstraite ?",
+          "options": [
+            {"id": "A", "text": "Peut avoir des méthodes abstraites", "is_correct": true},
+            {"id": "B", "text": "Ne peut pas avoir de constructeur", "is_correct": false},
+            {"id": "C", "text": "Toutes les méthodes sont abstraites", "is_correct": false},
+            {"id": "D", "text": "Ne peut pas avoir de variables", "is_correct": false}
+          ]
+        },
+        {
+          "_id": "java_l2_q20",
+          "question": "Quel mot-clé pour créer un thread ?",
+          "options": [
+            {"id": "A", "text": "new Process()", "is_correct": false},
+            {"id": "B", "text": "new Thread()", "is_correct": true},
+            {"id": "C", "text": "Thread.start()", "is_correct": false},
+            {"id": "D", "text": "createThread()", "is_correct": false}
+          ]
+        }
+      ]
+    }
+  ]
+}
